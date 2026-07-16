@@ -28,9 +28,11 @@ Basic usage
 
 1. run `./immich-album-share.pl --scan > somefile.yaml`
 2. check `somefile.yaml` for any albums you don't want to share
-3. if you don't want so share an album, remove it from `samefile.yaml`
-   so it won't be shared on `--apply` and also add it to the ignore
-   list in `config.yaml` so it will not show up in the next `--scan`
+3. if you don't want so share an album, add it to the ignore list in
+   `config.yaml` so it will be ignored on both `--scan` and `--apply`
+   actions (you can validate your edit by running
+   `/immich-album-share.pl --scan` again: the album should not be
+   included in the output any more)
 4. run `./immich-album-share.pl --apply < somefile.yml` to share
    the albums that need to be shared
 

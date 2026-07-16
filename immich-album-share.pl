@@ -361,8 +361,12 @@ sub apply_changes() {
     my $client = create_rest_client($config);
 
     my $actions = read_yaml_from_stdin();
-    share_albums($config, $client, $actions->{COMPLETELY_MISSING});
-    add_missing_users($client, $actions->{partial_missing});
+    
+    my $completely_missing_filtered = remove_ignored_albums($config, $actions->{COMPLETELY_MISSING});
+    my $partial_missing_filtered = remove_ignored_albums($config, $actions->{partial_missing});
+
+    share_albums($config, $client, $completely_missing_filtered);
+    add_missing_users($client, $partial_missing_filtered);
 }
 
 ### commandline handling
