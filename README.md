@@ -21,7 +21,7 @@ Setup
 -----
 
 1. copy `config.yaml.example` to `config.yaml` and edit to your needs
-2. run `./immich-album-share.pl -h` for further information
+2. run `./immich-album-share.pl --help` for further information
 
 Basic usage
 -----------
