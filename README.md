@@ -2,7 +2,8 @@ immich-album-share
 ==================
 
 Small script to check if you have shared all of your albums with a
-given set of other users.
+given set of other users and automatically add the missing shares.  
+Support ignoring selected albums from being automatically shared.
 
 I need this because while I want to share >90% of all my photos with
 the rest of the family, I don't want to enable partner share and
