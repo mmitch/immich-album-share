@@ -1,0 +1,16 @@
+---
+server:
+  api_key: "INSERT YOUR API KEY - permissions needed: album.read,album.share,albumUser.create"
+  base_url: https://your-server-here
+users:
+  expected:
+    - name: Username-1-to-share-with
+      id: user 1's UUID
+    - name: Username-2-to-share-with
+      id: user 2's UUID
+albums:
+  ignore:
+    - name: a name just for your reference
+      id: album UUID"
+    - name: again the name is just for you
+      id: another album UUID
